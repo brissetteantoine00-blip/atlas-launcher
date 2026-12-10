@@ -2,14 +2,14 @@
   "name": "Labyrinthe RP",
   "ip": "labyrintherp.mine.fun",
   "port": 25565,
-  "online": true,
+  "online": false,
   "players": 0,
-  "max": 10,
-  "motd": "Minecraft Legendary Edition",
-  "version": "1.20.1",
+  "max": 0,
+  "motd": "",
+  "version": null,
   "sample": [],
   "checkedAt": 1796862012207,
-  "source": "shared",
+  "source": "direct",
   "history": [
     {
       "t": 1796854200000,
@@ -733,6 +733,11 @@
     },
     {
       "t": 1796862840000,
+      "p": 0,
+      "o": 0
+    },
+    {
+      "t": 1796862900000,
       "p": 0,
       "o": 0
     }
