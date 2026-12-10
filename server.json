@@ -8,7 +8,7 @@
   "motd": "MɪɴᴇSᴛʀᴀᴛᴏʀ.com Best Minecraft Server Provider ! Ce serveur n'existe pas, créez le vôtre sur minestrator.com",
   "version": "MineStrator",
   "sample": [],
-  "checkedAt": 1796864533950,
+  "checkedAt": 1796864773600,
   "source": "direct",
   "history": [
     {
@@ -868,6 +868,26 @@
     },
     {
       "t": 1796864520000,
+      "p": 0,
+      "o": 1
+    },
+    {
+      "t": 1796864580000,
+      "p": 0,
+      "o": 1
+    },
+    {
+      "t": 1796864640000,
+      "p": 0,
+      "o": 1
+    },
+    {
+      "t": 1796864700000,
+      "p": 0,
+      "o": 1
+    },
+    {
+      "t": 1796864760000,
       "p": 0,
       "o": 1
     }
