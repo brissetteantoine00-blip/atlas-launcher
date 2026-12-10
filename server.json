@@ -4,11 +4,11 @@
   "port": 25565,
   "online": true,
   "players": 0,
-  "max": 20,
-  "motd": "A Minecraft Server",
-  "version": "1.21.1",
+  "max": 0,
+  "motd": "MɪɴᴇSᴛʀᴀᴛᴏʀ.com Best Minecraft Server Provider ! Ce serveur n'existe pas, créez le vôtre sur minestrator.com",
+  "version": "MineStrator",
   "sample": [],
-  "checkedAt": 1796864352868,
+  "checkedAt": 1796864533950,
   "source": "direct",
   "history": [
     {
@@ -853,6 +853,21 @@
     },
     {
       "t": 1796864340000,
+      "p": 0,
+      "o": 1
+    },
+    {
+      "t": 1796864400000,
+      "p": 0,
+      "o": 1
+    },
+    {
+      "t": 1796864460000,
+      "p": 0,
+      "o": 1
+    },
+    {
+      "t": 1796864520000,
       "p": 0,
       "o": 1
     }
